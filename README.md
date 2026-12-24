@@ -7,6 +7,7 @@
 ## Скачать
 
 - [Скачать последнюю версию](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk)
+- [1.0.8b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.8b.apk)
 - [1.0.7b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.7b.apk)
 - [1.0.6b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.6b.apk)
 - [1.0.5b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.5b.apk)
@@ -15,7 +16,9 @@
 - [0.1.0-alpha.12](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.12.apk)
 - [0.1.0-alpha.11](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.11.apk)
 
-Текущий релиз: **1.0.7b** (versionCode 17), beta.
+Текущий релиз: **1.0.8b** (versionCode 18), beta.
+
+В 1.0.8b: HTTPS-совместимость с российскими сертификатами для точных доменов ЦБ и ISS Мосбиржи (без изменения системного доверия), единая сетка настроек и виджетов, переработаны погода, музыкальная карточка и отступы. OTA — резервная проверка через GitHub API, фоновая проверка каждые 15 минут, диагностика полученной версии.
 
 В 1.0.7b: виджет курсов ЦБ РФ, торгуемых валютных пар Мосбиржи (публичный ISS с задержкой) и криптовалют (Kraken, USD), обновление каждые 15 минут при активном виджете, кэш и ручное обновление. Переработаны часы, дата, день недели и индикаторы связи для всех положений панели.
 
