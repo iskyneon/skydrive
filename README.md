@@ -7,6 +7,7 @@
 ## Скачать
 
 - [Скачать последнюю версию](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk)
+- [1.0.11](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.11.apk)
 - [1.0.10](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.10.apk)
 - [1.0.9b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.9b.apk)
 - [1.0.8b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.8b.apk)
@@ -18,7 +19,9 @@
 - [0.1.0-alpha.12](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.12.apk)
 - [0.1.0-alpha.11](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.11.apk)
 
-Текущий релиз: **1.0.10** (versionCode 20), production.
+Текущий релиз: **1.0.11** (versionCode 21), production.
+
+В 1.0.11: четыре двухцветные подложки с горизонтом — утро (06:00–10:00), день (10:00–17:00), вечер (17:00–21:00), ночь (21:00–06:00). Автоматическая смена по локальному времени, ручной выбор и сохранённый графит, превью в оформлении. Тёмная тема интерфейса сохраняется, окна не перезапускаются.
 
 В 1.0.10: исправлено дублирование запуска приложений при создании/изменении виртуального дисплея; запуск после готовности лаунчера и поверхности, запрет переноса встроенных активностей на основной дисплей при освобождении виртуального дисплея. Краткое восстановление выбранного HOME на основном дисплее после загрузки без постоянного перехвата экрана. Совместимость с BRUXE требует проверки после перезагрузки.
 
