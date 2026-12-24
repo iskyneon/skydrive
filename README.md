@@ -2,17 +2,20 @@
 
 Нативный автомобильный лаунчер для совместимых Android AI Box (Android 13 и новее).
 
-**Бесплатная APK-дистрибуция, закрытый исходный код.** Alpha — экспериментальная версия; проверяйте только на стоянке.
+**Бесплатная APK-дистрибуция, закрытый исходный код.** Beta — тестовая версия; проверяйте только на стоянке.
 
 ## Скачать
 
 - [Скачать последнюю версию](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk)
+- [1.0.5b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.5b.apk)
 - [0.1.0-alpha.14](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.14.apk)
 - [0.1.0-alpha.13](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.13.apk)
 - [0.1.0-alpha.12](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.12.apk)
 - [0.1.0-alpha.11](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.11.apk)
 
-Текущий релиз: **0.1.0-alpha.14** (versionCode 14).
+Текущий релиз: **1.0.5b** (versionCode 15), beta.
+
+В 1.0.5b: выбор штатного HOME Android, автозапуск и возврат после обновления для выбранного домашнего экрана; погода по местоположению, обновление каждый час, атрибуция в настройках. После первого перехода из alpha откройте SkyDrive и выберите «Настройки → Рабочий стол и автозапуск».
 
 В alpha.14: тонкий маркер скрытой панели; каждая зона может содержать приложение, один виджет или два виджета 50/50. Добавлены новости (RSS РБК, ТАСС, РИА) и музыкальный виджет MediaSession (с отдельным разрешением пользователя).
 

@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "package": "org.skyneon.launcher",
-  "versionCode": 14,
-  "versionName": "0.1.0-alpha.14",
+  "versionCode": 15,
+  "versionName": "1.0.5b",
   "minSdk": 32,
-  "file": "skydrive.0.1.0-alpha.14.apk",
-  "size": 189067,
-  "sha256": "9e3e4a684eae06fb254985d4b0b14d8e878e75da33843a95af4894746753cd91",
+  "file": "skydrive.1.0.5b.apk",
+  "size": 197259,
+  "sha256": "eb9a25a68b5484a11154bfa8e0e60a5fc131f32fc644850c4ad63497d393ca68",
   "certSha256": "d6aff714a0f4a04f45dfc57468c0bb0c917896957dd2b056f029730207ef59fa",
-  "publishedAt": "2026-12-24T17:35:18+00:00",
-  "notes": "Alpha.14: тонкий маркер панели; любой столбец — приложение, один виджет или два 50/50. Новости RSS и музыкальный виджет MediaSession. Тестовый релиз."
+  "publishedAt": "2026-12-24T17:50:16+00:00",
+  "notes": "Beta 1.0.5b: выбор SkyDrive домашним экраном Android, автозапуск и возврат после OTA для выбранного HOME. Погода по местоположению, обновление каждый час, источник в настройках. Первый переход с alpha: откройте SkyDrive и выберите его домашним экраном."
 }
