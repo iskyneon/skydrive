@@ -7,11 +7,14 @@
 ## Скачать
 
 - [Скачать последнюю версию](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk)
+- [0.1.0-alpha.14](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.14.apk)
 - [0.1.0-alpha.13](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.13.apk)
 - [0.1.0-alpha.12](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.12.apk)
 - [0.1.0-alpha.11](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.11.apk)
 
-Текущий релиз: **0.1.0-alpha.13** (versionCode 13).
+Текущий релиз: **0.1.0-alpha.14** (versionCode 14).
+
+В alpha.14: тонкий маркер скрытой панели; каждая зона может содержать приложение, один виджет или два виджета 50/50. Добавлены новости (RSS РБК, ТАСС, РИА) и музыкальный виджет MediaSession (с отдельным разрешением пользователя).
 
 В alpha.13: независимое размещение виджетов в четырёх зонах; погода и интернет-радио в одном пресете. Каталог: Radio Browser, прогноз: Open-Meteo (CC BY 4.0, бесплатный API для некоммерческого использования).
 
