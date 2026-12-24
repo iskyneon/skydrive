@@ -2,11 +2,12 @@
 
 Нативный автомобильный лаунчер для совместимых Android AI Box (Android 13 и новее).
 
-**Бесплатная APK-дистрибуция, закрытый исходный код.** Beta — тестовая версия; проверяйте только на стоянке.
+**Бесплатная APK-дистрибуция, закрытый исходный код.** Новый релиз проверяйте на стоянке.
 
 ## Скачать
 
 - [Скачать последнюю версию](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk)
+- [1.0.10](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.10.apk)
 - [1.0.9b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.9b.apk)
 - [1.0.8b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.8b.apk)
 - [1.0.7b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.7b.apk)
@@ -17,7 +18,9 @@
 - [0.1.0-alpha.12](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.12.apk)
 - [0.1.0-alpha.11](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.11.apk)
 
-Текущий релиз: **1.0.9b** (versionCode 19), beta.
+Текущий релиз: **1.0.10** (versionCode 20), production.
+
+В 1.0.10: исправлено дублирование запуска приложений при создании/изменении виртуального дисплея; запуск после готовности лаунчера и поверхности, запрет переноса встроенных активностей на основной дисплей при освобождении виртуального дисплея. Краткое восстановление выбранного HOME на основном дисплее после загрузки без постоянного перехвата экрана. Совместимость с BRUXE требует проверки после перезагрузки.
 
 В 1.0.9b: компактная адаптивная таблица курсов, обзор всех трёх источников, одна строка вкладок. ЦБ — публичное HTTPS-зеркало официальных дневных курсов cbr-xml-daily.ru с резервным запросом ЦБ и датой действия, 14 валют. Кнопка перезагрузки через системное меню питания в настройках устройства.
 
