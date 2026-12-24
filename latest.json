@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "package": "org.skyneon.launcher",
-  "versionCode": 11,
-  "versionName": "0.1.0-alpha.11",
+  "versionCode": 12,
+  "versionName": "0.1.0-alpha.12",
   "minSdk": 32,
-  "file": "skydrive.0.1.0-alpha.11.apk",
-  "size": 148107,
-  "sha256": "0a5abb80e4359149cad0311cad4a43ebbedf0b65bfa209592b263a3712df85f8",
+  "file": "skydrive.0.1.0-alpha.12.apk",
+  "size": 164491,
+  "sha256": "0230202752165baa8c51484cbba40cd34878e6ddac450a9da6f9f38bb60f08d1",
   "certSha256": "d6aff714a0f4a04f45dfc57468c0bb0c917896957dd2b056f029730207ef59fa",
-  "publishedAt": "2026-12-24T16:54:17+00:00",
-  "notes": "Alpha.11: OTA-обновления и защита release-сборки R8. Ночной дизайн Graphite, пресеты и касания сохранены. Экспериментальная версия для тестирования."
+  "publishedAt": "2026-12-24T17:10:52+00:00",
+  "notes": "Alpha.12: панель слева, справа, сверху, снизу или скрыта; новый пресет с двумя приложениями и погодой. Выбор города, текущие условия и прогноз Open-Meteo. Старые пресеты и разрешения остаются. Тестовый релиз."
 }
