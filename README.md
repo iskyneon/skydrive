@@ -7,13 +7,16 @@
 ## Скачать
 
 - [Скачать последнюю версию](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk)
+- [1.0.6b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.6b.apk)
 - [1.0.5b](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.5b.apk)
 - [0.1.0-alpha.14](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.14.apk)
 - [0.1.0-alpha.13](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.13.apk)
 - [0.1.0-alpha.12](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.12.apk)
 - [0.1.0-alpha.11](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.0.1.0-alpha.11.apk)
 
-Текущий релиз: **1.0.5b** (versionCode 15), beta.
+Текущий релиз: **1.0.6b** (versionCode 16), beta.
+
+В 1.0.6b: полупрозрачные боковая панель и виджеты, симметричная полоса возврата с кантом. Радио — пять популярных станций РФ по голосам каталога или пять закреплённых избранных. Новости — отдельные строки и чтение текста, предоставленного RSS, внутри виджета.
 
 В 1.0.5b: выбор штатного HOME Android, автозапуск и возврат после обновления для выбранного домашнего экрана; погода по местоположению, обновление каждый час, атрибуция в настройках. После первого перехода из alpha откройте SkyDrive и выберите «Настройки → Рабочий стол и автозапуск».
 
