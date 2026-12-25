@@ -8,7 +8,7 @@
 
 [**Скачать SkyDrive Launcher — APK**](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk)
 
-![Бесплатно](https://img.shields.io/badge/%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-25855A?style=flat-square) ![Android 13 и новее](https://img.shields.io/badge/Android%2013%2B-27834F?style=flat-square&logo=android&logoColor=white) ![Без root](https://img.shields.io/badge/%D0%91%D0%B5%D0%B7%20root-475569?style=flat-square) ![Русский и английский интерфейс](https://img.shields.io/badge/RU%20%2F%20EN-8066BA?style=flat-square)
+[![Версия](https://img.shields.io/github/v/release/iskyneon/skydrive?style=flat-square&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=2563EB)](https://github.com/iskyneon/skydrive/releases/latest) ![Бесплатно](https://img.shields.io/badge/%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-25855A?style=flat-square) ![Android 13 и новее](https://img.shields.io/badge/Android%2013%2B-27834F?style=flat-square&logo=android&logoColor=white) ![Без root](https://img.shields.io/badge/%D0%91%D0%B5%D0%B7%20root-475569?style=flat-square) ![Русский и английский интерфейс](https://img.shields.io/badge/RU%20%2F%20EN-8066BA?style=flat-square)
 
 ![SkyDrive Launcher — интерфейс, приложения, виджеты и настройка рабочего стола](assets/skydrive-demo.gif)
 
