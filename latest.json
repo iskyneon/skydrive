@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "package": "org.skyneon.launcher",
-  "versionCode": 27,
-  "versionName": "1.0.17",
+  "versionCode": 28,
+  "versionName": "1.0.18",
   "minSdk": 32,
-  "file": "skydrive.1.0.17.apk",
-  "size": 595068,
-  "sha256": "0e05f697573f2a928333d589eb17d1a4497d7e7d210c7cc089a0cbb9d6e3b1c7",
+  "file": "skydrive.1.0.18.apk",
+  "size": 599164,
+  "sha256": "c53d0f730ee1bb422646dd931dcace52ff1be650f3d88cd1362bf5d059c7b1c0",
   "certSha256": "d6aff714a0f4a04f45dfc57468c0bb0c917896957dd2b056f029730207ef59fa",
-  "publishedAt": "2026-12-25T10:01:54+00:00",
-  "notes": "1.0.17: фирменная заставка SkyDrive, выбор языка при первом запуске, резервное копирование и восстановление пресетов, виджетов и настроек через файл JSON.",
-  "notesEn": "1.0.17: branded startup screen, first-launch language selection, and JSON backup/restore of presets, widgets and settings."
+  "publishedAt": "2026-12-25T10:09:56+00:00",
+  "notes": "1.0.18: восстановление зависшей OTA-установки без ADB — отмена активной сессии, повтор с системным подтверждением, проверка состояния и корректная обработка окна установщика.",
+  "notesEn": "1.0.18: recover stalled OTA installs without ADB: cancel an active session, retry with system confirmation, recheck status, and handle installation approval in the foreground."
 }
