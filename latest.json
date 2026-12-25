@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "package": "org.skyneon.launcher",
-  "versionCode": 29,
-  "versionName": "1.0.19",
+  "versionCode": 30,
+  "versionName": "1.0.20",
   "minSdk": 32,
-  "file": "skydrive.1.0.19.apk",
-  "size": 599164,
-  "sha256": "6f8e23436c672f78c28cf6f22b7e8ee6484d11445c8d9b9e1feed1c2756831b9",
+  "file": "skydrive.1.0.20.apk",
+  "size": 603260,
+  "sha256": "a1c10b82008eeb04554664e111ad5fd18b9aa6e2701d0ef2495fd2ad1455e0dd",
   "certSha256": "d6aff714a0f4a04f45dfc57468c0bb0c917896957dd2b056f029730207ef59fa",
-  "publishedAt": "2026-12-25T10:11:58+00:00",
-  "notes": "1.0.19: сброс настроек с подтверждением и повторным выбором языка на стартовой заставке. Системные разрешения и роль HOME сохраняются. Включено восстановление зависшей OTA-установки из 1.0.18.",
-  "notesEn": "1.0.19: confirmed settings reset, including fresh language selection on the startup screen. Preserves Android permissions and the HOME role. Includes 1.0.18 OTA session recovery."
+  "publishedAt": "2026-12-25T11:04:02+00:00",
+  "notes": "1.0.20: управление треками и Play/Pause стандартными медиакнопками руля, активной медиасессией и интернет-радио. Переключатель в настройках музыки. Штатное управление громкостью сохранено.",
+  "notesEn": "1.0.20: standard media keys for track switching and Play/Pause with the active media session or internet radio. Optional toggle in Music settings. Normal Android volume handling preserved."
 }
