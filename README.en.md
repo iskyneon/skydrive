@@ -2,7 +2,7 @@
 
 [Русский](README.md) · **English**
 
-**A modern home screen for automotive Android AI Boxes.**
+**A modern home screen for automotive Android Car Boxes.**
 
 Navigation, music, weather and the apps you need — on a single screen. SkyDrive turns your Android box into a customizable multimedia space suited to your car.
 
