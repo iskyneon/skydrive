@@ -1,13 +1,14 @@
 {
   "schema": 1,
   "package": "org.skyneon.launcher",
-  "versionCode": 25,
-  "versionName": "1.0.15",
+  "versionCode": 26,
+  "versionName": "1.0.16",
   "minSdk": 32,
-  "file": "skydrive.1.0.15.apk",
-  "size": 578606,
-  "sha256": "23e9656d8eb60dee9e2146c0cf7e8c74443d8f6a8a3208eb12c61acde3ce234a",
+  "file": "skydrive.1.0.16.apk",
+  "size": 586798,
+  "sha256": "25b986a2f411f56ceda04b46a81f88a023508964d0320a80492cbf40f2091da1",
   "certSha256": "d6aff714a0f4a04f45dfc57468c0bb0c917896957dd2b056f029730207ef59fa",
-  "publishedAt": "2026-12-24T20:53:38+00:00",
-  "notes": "1.0.15: удаление SkyDrive из настроек с безопасным возвратом к заводскому рабочему столу. Android подтверждает выбор лаунчера и удаление; данные остальных приложений сохраняются."
+  "publishedAt": "2026-12-25T09:45:42+00:00",
+  "notes": "1.0.16: русский и английский интерфейс, переключатель языка в настройках, локализация виджетов и обновлений. Автоматическая подписанная OTA-сборка через GitHub Actions.",
+  "notesEn": "1.0.16: Russian and English UI, persistent language selection in Settings, localized widgets and update messages. Automated signed OTA builds via GitHub Actions."
 }
