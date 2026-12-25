@@ -17,6 +17,7 @@ Navigation, music, weather and the apps you need — on a single screen. SkyDriv
 - **Two apps at once.** For example, navigation and music side by side. Both run inside SkyDrive in their own interactive windows, without Android's split-screen divider.
 - **Presets.** Create your own workspaces: one full-screen app, two apps side by side, an app with widgets, or a combination of widgets. Choose installed apps, arrange zones and adjust their proportions.
 - **Quick-access dock.** Position it on the left, right, top or bottom, or hide it to make more room. The clock, date, weekday, mobile network and Wi-Fi indicators are always at hand while the dock is visible.
+- **Control Center.** Tap the clock and connection indicators to open it in the larger preset zone. Wi-Fi, Bluetooth, mobile data, hotspot, VPN, volume and power. Direct system toggles are intended for compatible Carlinkit Ambient devices; VPN connection support depends on the client.
 - **App library.** Browse installed apps, search, and launch them normally in full screen.
 - **Immersive interface.** Rounded windows, translucent panels, a consistent dark theme and large controls designed for wide automotive displays.
 
@@ -54,9 +55,13 @@ The music widget requires notification access, and automatic weather location re
 
 ## Updates
 
-SkyDrive checks for new versions. To install an update, open **Settings → Updates**. SkyDrive verifies the update's integrity and signing certificate; Android may request installation confirmation.
+**One-time migration from 1.x to 2.x.** The final [1.0.21 release](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.21.apk) explains the transition. Back up your settings, uninstall SkyDrive 1.x, install [SkyDrive 2.x from GitHub Releases](https://github.com/iskyneon/skydrive/releases/latest), restore settings and grant any required Android permissions again.
 
-There is no need to uninstall the previous version — updates install over it. If SkyDrive is your default home screen, it launches at device startup and returns after a normal update, when supported by the firmware.
+**From 2.0 onward**, install new versions in **Settings → Updates** without uninstalling. The 2.x OTA channel verifies an independent manifest signature from the original private SkyDrive release key, the APK hash, package, version and signing certificate. Android may request confirmation.
+
+> **Important:** 2.x APKs use the publicly known AOSP development platform key matching Ambient. This key cannot protect Android against other APKs signed with it. Independent authentication protects the in-app OTA path only. Install exclusively from the official SkyDrive repository.
+
+If SkyDrive is your default home screen, it launches at device startup and returns after a normal update, when supported by the firmware.
 
 ## Uninstalling
 
