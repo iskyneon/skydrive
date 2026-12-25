@@ -46,7 +46,7 @@ Four original panoramic backgrounds: morning sunrise, bright daylight, evening s
 SkyDrive is intended for compatible automotive Android AI Boxes running Android 13 or later. Its primary test platform is the **Carlinkit Ambient** with BRUXE firmware. Embedded windows and touch behavior may vary across devices and firmware.
 
 1. [Download the latest APK](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) on your Android box and install it.
-2. Launch SkyDrive. On first launch, grant the touch accessibility permission in Android to control apps inside the embedded windows.
+2. Launch SkyDrive. From 2.0.1, on matching Ambient firmware the app attempts native touch forwarding; Accessibility is not requested at startup. If touches do not work, open **Settings → Touch** to check the status or configure the fallback.
 3. Open **Presets** and configure your home screen.
 4. Starting with version 1.0.16, choose English or Russian in **Settings → Language** (initially **Настройки → Язык**).
 5. To use SkyDrive instead of the factory home screen, choose it under **Settings → Home and auto-start**.
