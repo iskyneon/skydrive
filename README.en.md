@@ -57,10 +57,6 @@ The music widget requires notification access, and automatic weather location re
 
 **One-time migration from 1.x to 2.x.** The final [1.0.21 release](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.21.apk) explains the transition. Back up your settings, uninstall SkyDrive 1.x, install [SkyDrive 2.x from GitHub Releases](https://github.com/iskyneon/skydrive/releases/latest), restore settings and grant any required Android permissions again.
 
-**From 2.0 onward**, install new versions in **Settings → Updates** without uninstalling. The 2.x OTA channel verifies an independent manifest signature from the original private SkyDrive release key, the APK hash, package, version and signing certificate. Android may request confirmation.
-
-> **Important:** 2.x APKs use the publicly known AOSP development platform key matching Ambient. This key cannot protect Android against other APKs signed with it. Independent authentication protects the in-app OTA path only. Install exclusively from the official SkyDrive repository.
-
 If SkyDrive is your default home screen, it launches at device startup and returns after a normal update, when supported by the firmware.
 
 ## Uninstalling
