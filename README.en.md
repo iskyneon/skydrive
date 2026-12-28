@@ -8,9 +8,9 @@
 
 [![Version](https://img.shields.io/github/v/release/iskyneon/skydrive?style=flat-square&label=Version&color=2563EB)](https://github.com/iskyneon/skydrive/releases/latest) ![Free](https://img.shields.io/badge/Free-25855A?style=flat-square) ![Android 13 and later](https://img.shields.io/badge/Android%2013%2B-27834F?style=flat-square&logo=android&logoColor=white) ![No root](https://img.shields.io/badge/No%20root-475569?style=flat-square) ![English and Russian UI](https://img.shields.io/badge/EN%20%2F%20RU-8066BA?style=flat-square)
 
-![Yandex Navigator and Yandex Music running side by side in SkyDrive](assets/skydrive-demo.gif)
+![SkyDrive 2.1.0 demo showing navigation, music, weather, the control center, Quick Preset, the Combo widget, three windows and wallpaper selection](assets/skydrive-demo.en.gif)
 
-*Two apps running on a car box. The demo shows an earlier version of the dock.*
+*SkyDrive 2.1.0 interface mockups with sample data. The gold rings show where to tap.*
 
 [Presets](#presets) · [Large screen](#large-screen) · [Widgets](#widgets) · [Controls](#controls) · [Appearance](#appearance) · [Compatibility](#compatibility) · [FAQ](#faq)
 

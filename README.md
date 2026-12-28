@@ -8,9 +8,9 @@
 
 [![Версия](https://img.shields.io/github/v/release/iskyneon/skydrive?style=flat-square&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=2563EB)](https://github.com/iskyneon/skydrive/releases/latest) ![Бесплатно](https://img.shields.io/badge/%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-25855A?style=flat-square) ![Android 13 и новее](https://img.shields.io/badge/Android%2013%2B-27834F?style=flat-square&logo=android&logoColor=white) ![Без root](https://img.shields.io/badge/%D0%91%D0%B5%D0%B7%20root-475569?style=flat-square) ![Русский и английский интерфейс](https://img.shields.io/badge/RU%20%2F%20EN-8066BA?style=flat-square)
 
-![Яндекс Навигатор и Яндекс Музыка в двух окнах SkyDrive](assets/skydrive-demo.gif)
+![Демонстрация SkyDrive 2.1.0 — навигация, музыка, погода, Центр управления, Quick Preset, виджет «Комбо», три окна и выбор обоев](assets/skydrive-demo.gif)
 
-*Два приложения на одной приставке. В ролике показана ранняя версия панели.*
+*Макеты интерфейса SkyDrive 2.1.0 с примерами данных. Золотые круги показывают места нажатий.*
 
 [Пресеты](#пресеты) · [Большой экран](#большой-экран) · [Виджеты](#виджеты) · [Управление](#управление) · [Оформление](#оформление) · [Совместимость](#совместимость) · [Частые вопросы](#частые-вопросы)
 
