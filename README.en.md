@@ -4,7 +4,7 @@
 
 **Navigation, music and widgets on one dashboard.** SkyDrive replaces the home screen on your Android car box. Save a layout for city driving and another for road trips, then switch between them with a single tap.
 
-[**Download APK**](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) · [SkyDrive website](https://skydrive.one/) · [Release notes](https://github.com/iskyneon/skydrive/releases/latest) · [Installation](#installation) · [Updates](#updates)
+[**Download APK**](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) · [Release notes](https://github.com/iskyneon/skydrive/releases/latest) · [Installation](#installation) · [Updates](#updates)
 
 [![Version](https://img.shields.io/github/v/release/iskyneon/skydrive?style=flat-square&label=Version&color=2563EB)](https://github.com/iskyneon/skydrive/releases/latest) ![Free](https://img.shields.io/badge/Free-25855A?style=flat-square) ![Android 13 and later](https://img.shields.io/badge/Android%2013%2B-27834F?style=flat-square&logo=android&logoColor=white) ![No root](https://img.shields.io/badge/No%20root-475569?style=flat-square) ![English and Russian UI](https://img.shields.io/badge/EN%20%2F%20RU-8066BA?style=flat-square)
 
@@ -18,6 +18,8 @@
 
 A preset remembers your apps, widgets, window proportions and app scaling. Run two different apps side by side. Each window responds directly to touch, with no Android split-screen divider.
 
+**Two-zone splits.** Choose how much space each side gets — 30:70, 35:65, 40:60, 50:50, 60:40, 65:35 or 70:30. At 65:35, a map on the left takes up nearly two thirds of the workspace.
+
 | Use case | What you see | Layout |
 | --- | --- | --- |
 | Navigation only | A map across the entire workspace | One zone |
@@ -25,7 +27,7 @@ A preset remembers your apps, widgets, window proportions and app scaling. Run t
 | Road trip | A map next to a narrow column with radio, weather, news and rates | Two zones, 70:30 with Combo |
 | Wide display | Navigation, Yandex Music and a parking map in 2GIS | Three zones, In a row |
 
-Look for **Quick Preset** on the dock, marked by two arrows forming a circle. Tap it to open the next available preset. After the last one, SkyDrive returns to the first, skipping layouts that don't fit the display.
+**Quick Preset.** Tap the two arrows on the dock to cycle through your presets. After the last one, SkyDrive returns to the first. It skips layouts that do not fit and presets with unavailable apps or widgets. If the list is empty, the preset editor opens.
 
 ### Set up a map with music and weather
 
@@ -34,47 +36,55 @@ Look for **Quick Preset** on the dock, marked by two arrows forming a circle. Ta
 3. On the right, tap **Widgets → + Choose widget → Music**, then **+ Second widget → Weather**.
 4. Under **Screen proportions**, select **60:40** and tap **Save and open**. The map fills the left side from top to bottom. The two widgets share the right side equally.
 
-To keep the full music app on the right, select it under **App** and tap **+ Bottom → Weather**. Give the forecast 30%, 38% or 50% of the height. Use **+ Top** to put it above the app.
+To keep the full music app on the right, select it under **App** and tap **+ Bottom → Weather**. Give the forecast 30%, 38% or 50% of the height. Use **+ Top** to put it above the app. You can add both at once. If they take up more than 64% of the height together, SkyDrive scales them down proportionally to leave room for the app.
 
 ## Large screen
 
-Starting with [2.1.0](https://github.com/iskyneon/skydrive/releases/tag/2.1.0), you can run three apps at once or replace any of them with a widget. Large screen mode is optional. Turning it off keeps all your saved presets.
+Starting with [2.1.0](https://github.com/iskyneon/skydrive/releases/tag/2.1.0), you can run three apps at once or replace any of them with a widget. Large screen mode is optional. Turning it off keeps all your saved presets. When the mode is on, Quick Preset cycles through standard and three-zone presets together.
 
 1. Go to **Settings → Appearance → Large screen → Enabled**.
 2. Open **Presets → + New → Three zones** and choose an app or widget for each zone.
 3. Choose a **Window layout** and tap **Save and open**.
 
-| Layout | How it divides the workspace | When to use it |
-| --- | --- | --- |
-| **Auto** | SkyDrive picks a layout based on the aspect ratio, available space and DPI | A good starting point on any display |
-| **Two on right** | The main window takes 62% of the width. The other two stack on the right | Landscape displays such as 16:10 |
-| **Two below** | The top window takes 58% of the height. The other two share the bottom row | Square or portrait displays |
-| **In a row** | Three full-height windows with a 50:25:25 split | Ultrawide displays such as 1920 × 720 |
+![Stacked windows on the right or below, three in a row and a compact layout for 800 × 480](assets/skydrive-layouts.en.gif)
 
-**Adjusting the scale.** Your car may give the box only part of the display. Start at 180 under **App scaling · DPI** in the preset editor. Increase it for larger labels and buttons. If three windows won't fit, lower the DPI or hide the dock. There are six settings from 140 to 238.
+| Layout | How it divides the workspace | Examples at 180 DPI with the dock on the left |
+| --- | --- | --- |
+| **Auto** | SkyDrive picks a layout based on the aspect ratio, available space and DPI | A good starting point |
+| **Two on right** | The main window takes 62% of the width. The other two stack on the right | 1280 × 720, 1600 × 1000 |
+| **Two below** | The top window takes 58% of the height. The other two share the bottom row | 1200 × 1200, 900 × 1200 |
+| **In a row** | Three full-height windows with a 50:25:25 split | 1920 × 720 |
+
+**Adjusting the scale.** Check how much of the display your car makes available to the box. In the preset editor, **App scaling · DPI** offers 140, 160, **180**, 200, 220 and 238. Start at 180 and increase it for larger labels. If three windows do not fit, lower the DPI or hide the dock. At 800 × 480 and 180 DPI, use one or two zones.
 
 ## Widgets
 
+![The six SkyDrive widgets with sample data — music, weather, radio, news, exchange rates and Combo](assets/skydrive-widgets.en.gif)
+
 | Widget | What you can do |
 | --- | --- |
-| **Combo** | Choose Widgets → Combo on either side. Exchange rates, five headlines, an hourly forecast and internet radio share a single column that takes up 30% of the screen. Tap a headline to read the story. |
-| **Weather** | Pick a city or allow location access. See current conditions and a two- or three-day forecast depending on the widget's width. |
-| **Music** | Choose a player such as Yandex Music or Spotify. Pause playback and skip tracks while keeping your map in view. |
+| **Combo** | In a two-zone preset, choose Widgets → Combo on either side. SkyDrive automatically gives it 30% of the width. In a three-zone preset, Combo fills the selected zone. |
+| **Weather** | Pick a city or allow location access. See current conditions and a two- or three-day forecast depending on the widget's width. Forecasts refresh about every 15 minutes. Background updates use the last city without accessing GPS. |
+| **Music** | Choose a player such as Yandex Music or Spotify. Pause playback and skip tracks while keeping your map in view. Artwork, track details and progress depend on access to Android media sessions. |
 | **Internet radio** | Search the station directory and use the pin icon to keep up to five favorites within reach, or use the popular stations list. |
-| **News** | Choose feeds from RBC, TASS and RIA Novosti. Tap a headline to read the summary or article provided in the publisher's RSS feed. |
+| **News** | Choose feeds from RBC, TASS and RIA Novosti. Tap a headline to read the summary or article provided in the publisher's RSS feed. If the feed only includes an excerpt, tap “Read on source website”. |
 | **Exchange rates** | Switch between official Bank of Russia rates in rubles, delayed Moscow Exchange quotes and cryptocurrency prices in USD from Kraken. The active widget refreshes every 15 minutes. |
+
+**Inside Combo.** USD/RUB, EUR/RUB and BTC/USD appear at the top. Below them are five headlines, forecasts for 06:00, 10:00, 14:00, 18:00 and 22:00, and radio controls. Tap a headline to read the story in the widget.
 
 Live data and internet radio require an internet connection.
 
 ## Controls
 
 - **Dock.** Pin the dock to any edge, or hide it and tap the narrow strip to bring it back. It shows the time, date, day of the week and network status. The active icon turns gold. Tap the four squares to find an installed app and open it full screen.
-- **Control center.** Tap the clock to adjust the volume or access Wi-Fi, Bluetooth, mobile data, hotspot, VPN and power controls in the larger zone. The second window stays visible. Available controls depend on firmware and permissions. VPN also requires a compatible client.
+- **Control center.** Tap the clock to adjust or mute the volume, manage Wi-Fi, Bluetooth, mobile data, hotspot and VPN, or open the power menu or Android settings. The second window stays visible. Available controls depend on firmware and permissions. VPN requires a compatible client.
 - **Steering wheel buttons.** Open **Settings → Music** and enable **Media buttons**. While SkyDrive is open, compatible buttons let you skip tracks and pause or resume music and radio.
 
 ## Appearance
 
 Choose a wallpaper and startup screen under **Settings → Appearance**. The interface stays dark with every wallpaper.
+
+![Four scheduled wallpapers and example startup screens for Kia, Belgee and BMW](assets/skydrive-themes.en.gif)
 
 - **[From dawn to night](assets/day_state.png).** The panorama adapts to your display. Dawn starts at 06:00, daytime at 10:00, sunset at 17:00 and night at 21:00, all in local time.
 - **My photo.** On the box, choose a JPG, PNG or WebP file up to 20 MB and 40 MP, with neither side longer than 8192 pixels. Choosing your own photo, Graphite or a fixed panorama turns off scheduled wallpaper changes.
@@ -91,6 +101,12 @@ The same APK has been tested on both boxes below. SkyDrive runs on the box, whic
 
 Neither model requires root. On other boxes running Android 13 or later, embedded windows, touch input and system controls depend on the firmware. Check permissions under **Settings → Diagnostics**.
 
+**What to check on another box**
+
+- **Touch.** Check the app panes and the Touch entry. If a pane does not respond, go to **Settings → Touch → Retry check**.
+- **Music.** If the track plays without cover art, check `MEDIA_CONTENT_CONTROL`.
+- **System controls.** Check the system permission and the permissions for individual switches. For example, look for `TETHER_PRIVILEGED` if the hotspot toggle is unavailable.
+
 ## Installation
 
 Set up the home screen while parked. If you're running 1.x, [back up your settings first](#upgrading-from-1x).
@@ -103,6 +119,8 @@ Set up the home screen while parked. If you're running 1.x, [back up your settin
 ## Updates
 
 **Over-the-air updates for 2.x.** Go to **Settings → Updates → Check**. If you already see **Update available**, tap it. Read the release notes, select **Download → Install with confirmation** and confirm the installation in Android.
+
+If SkyDrive is your default launcher, it tries to reopen your saved preset after the update. If the firmware blocks automatic startup, open SkyDrive manually.
 
 > SkyDrive 2.x APKs use a publicly available AOSP test key. For manual installation, download the APK only from the official SkyDrive repository. The in-app updater separately verifies the [OTA manifest](latest-v2.json) signature and the APK's SHA-256 checksum.
 
