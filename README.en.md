@@ -2,71 +2,150 @@
 
 [Русский](README.md) · **English**
 
-**A modern home screen for automotive Android Car Boxes.**
+**Navigation, music and widgets on one dashboard.** SkyDrive replaces the home screen on your Android car box. Save a layout for city driving and another for road trips, then switch between them with a single tap.
 
-Navigation, music, weather and the apps you need — on a single screen. SkyDrive turns your Android box into a customizable multimedia space suited to your car.
-
-[**Download SkyDrive Launcher — APK**](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk)
+[**Download APK**](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) · [SkyDrive website](https://skydrive.one/) · [Release notes](https://github.com/iskyneon/skydrive/releases/latest) · [Installation](#installation) · [Updates](#updates)
 
 [![Version](https://img.shields.io/github/v/release/iskyneon/skydrive?style=flat-square&label=Version&color=2563EB)](https://github.com/iskyneon/skydrive/releases/latest) ![Free](https://img.shields.io/badge/Free-25855A?style=flat-square) ![Android 13 and later](https://img.shields.io/badge/Android%2013%2B-27834F?style=flat-square&logo=android&logoColor=white) ![No root](https://img.shields.io/badge/No%20root-475569?style=flat-square) ![English and Russian UI](https://img.shields.io/badge/EN%20%2F%20RU-8066BA?style=flat-square)
 
-![SkyDrive Launcher — interface, apps, widgets and home screen customization](assets/skydrive-demo.gif)
+![Yandex Navigator and Yandex Music running side by side in SkyDrive](assets/skydrive-demo.gif)
 
-## Your screen, your layout
+*Two apps running on a car box. The demo shows an earlier version of the dock.*
 
-- **Two apps at once.** For example, navigation and music side by side. Both run inside SkyDrive in their own interactive windows, without Android's split-screen divider.
-- **Presets.** Create your own workspaces: one full-screen app, two apps side by side, an app with widgets, or a combination of widgets. Choose installed apps, arrange zones and adjust their proportions.
-- **Quick-access dock.** Position it on the left, right, top or bottom, or hide it to make more room. The clock, date, weekday, mobile network and Wi-Fi indicators are always at hand while the dock is visible.
-- **Control Center.** Tap the clock and connection indicators to open it in the larger preset zone. Wi-Fi, Bluetooth, mobile data, hotspot, VPN, volume and power. Available controls depend on firmware and system permissions. VPN controls also depend on the VPN client.
-- **App library.** Browse installed apps, search, and launch them normally in full screen.
-- **Immersive interface.** Rounded windows, translucent panels, a consistent dark theme and large controls designed for wide automotive displays.
+[Presets](#presets) · [Large screen](#large-screen) · [Widgets](#widgets) · [Controls](#controls) · [Appearance](#appearance) · [Compatibility](#compatibility) · [FAQ](#faq)
 
-## Built-in widgets
+## Presets
 
-Widgets can replace an app or be combined in pairs within a zone.
+A preset remembers your apps, widgets, window proportions and app scaling. Run two different apps side by side. Each window responds directly to touch, with no Android split-screen divider.
 
-| Widget | Features |
+| Use case | What you see | Layout |
+| --- | --- | --- |
+| Navigation only | A map across the entire workspace | One zone |
+| City driving | A map on the left, with music and weather stacked on the right | Two zones, 60:40 |
+| Road trip | A map next to a narrow column with radio, weather, news and rates | Two zones, 70:30 with Combo |
+| Wide display | Navigation, Yandex Music and a parking map in 2GIS | Three zones, In a row |
+
+Look for **Quick Preset** on the dock, marked by two arrows forming a circle. Tap it to open the next available preset. After the last one, SkyDrive returns to the first, skipping layouts that don't fit the display.
+
+### Set up a map with music and weather
+
+1. Open **Presets → + New → Two zones**.
+2. On the left, tap **App → Choose app** and select your navigation app.
+3. On the right, tap **Widgets → + Choose widget → Music**, then **+ Second widget → Weather**.
+4. Under **Screen proportions**, select **60:40** and tap **Save and open**. The map fills the left side from top to bottom. The two widgets share the right side equally.
+
+To keep the full music app on the right, select it under **App** and tap **+ Bottom → Weather**. Give the forecast 30%, 38% or 50% of the height. Use **+ Top** to put it above the app.
+
+## Large screen
+
+Starting with [2.1.0](https://github.com/iskyneon/skydrive/releases/tag/2.1.0), you can run three apps at once or replace any of them with a widget. Large screen mode is optional. Turning it off keeps all your saved presets.
+
+1. Go to **Settings → Appearance → Large screen → Enabled**.
+2. Open **Presets → + New → Three zones** and choose an app or widget for each zone.
+3. Choose a **Window layout** and tap **Save and open**.
+
+| Layout | How it divides the workspace | When to use it |
+| --- | --- | --- |
+| **Auto** | SkyDrive picks a layout based on the aspect ratio, available space and DPI | A good starting point on any display |
+| **Two on right** | The main window takes 62% of the width. The other two stack on the right | Landscape displays such as 16:10 |
+| **Two below** | The top window takes 58% of the height. The other two share the bottom row | Square or portrait displays |
+| **In a row** | Three full-height windows with a 50:25:25 split | Ultrawide displays such as 1920 × 720 |
+
+**Adjusting the scale.** Your car may give the box only part of the display. Start at 180 under **App scaling · DPI** in the preset editor. Increase it for larger labels and buttons. If three windows won't fit, lower the DPI or hide the dock. There are six settings from 140 to 238.
+
+## Widgets
+
+| Widget | What you can do |
 | --- | --- |
-| **Weather** | Current temperature, conditions and a three-day forecast. Automatic city selection using location or manual selection. Hourly updates. |
-| **Music** | Artwork, artist, track title and playback controls for compatible players including Yandex Music, Spotify and YouTube Music. |
-| **Internet radio** | Station directory, popular stations and a personal favorites list for quick switching. |
-| **News** | Headlines and available syndicated article text directly in the widget, without leaving SkyDrive. |
-| **Exchange rates** | Official Bank of Russia FX rates, delayed Moscow Exchange currency quotes and major cryptocurrencies. Compact overview and dedicated tabs, refreshed every 15 minutes. |
+| **Combo** | Choose Widgets → Combo on either side. Exchange rates, five headlines, an hourly forecast and internet radio share a single column that takes up 30% of the screen. Tap a headline to read the story. |
+| **Weather** | Pick a city or allow location access. See current conditions and a two- or three-day forecast depending on the widget's width. |
+| **Music** | Choose a player such as Yandex Music or Spotify. Pause playback and skip tracks while keeping your map in view. |
+| **Internet radio** | Search the station directory and use the pin icon to keep up to five favorites within reach, or use the popular stations list. |
+| **News** | Choose feeds from RBC, TASS and RIA Novosti. Tap a headline to read the summary or article provided in the publisher's RSS feed. |
+| **Exchange rates** | Switch between official Bank of Russia rates in rubles, delayed Moscow Exchange quotes and cryptocurrency prices in USD from Kraken. The active widget refreshes every 15 minutes. |
 
-Online widgets need an internet connection. Data availability depends on their respective providers. Third-party apps and news feeds retain their own language.
+Live data and internet radio require an internet connection.
 
-## An interface that changes with the time of day
+## Controls
 
-Four original panoramic backgrounds: morning sunrise, bright daylight, evening sunset and moonlit night. SkyDrive can switch them automatically based on local time while retaining a comfortable dark interface. You can also select any background manually, including neutral graphite.
+- **Dock.** Pin the dock to any edge, or hide it and tap the narrow strip to bring it back. It shows the time, date, day of the week and network status. The active icon turns gold. Tap the four squares to find an installed app and open it full screen.
+- **Control center.** Tap the clock to adjust the volume or access Wi-Fi, Bluetooth, mobile data, hotspot, VPN and power controls in the larger zone. The second window stays visible. Available controls depend on firmware and permissions. VPN also requires a compatible client.
+- **Steering wheel buttons.** Open **Settings → Music** and enable **Media buttons**. While SkyDrive is open, compatible buttons let you skip tracks and pause or resume music and radio.
 
-![SkyDrive Launcher — morning, day, evening and night](assets/day_state.png)
+## Appearance
+
+Choose a wallpaper and startup screen under **Settings → Appearance**. The interface stays dark with every wallpaper.
+
+- **[From dawn to night](assets/day_state.png).** The panorama adapts to your display. Dawn starts at 06:00, daytime at 10:00, sunset at 17:00 and night at 21:00, all in local time.
+- **My photo.** On the box, choose a JPG, PNG or WebP file up to 20 MB and 40 MP, with neither side longer than 8192 pixels. Choosing your own photo, Graphite or a fixed panorama turns off scheduled wallpaper changes.
+- **Startup screen.** Keep the SkyDrive logo or pick from 144 car brands. On a cold start, the logo appears for 8 seconds by default. Tap to skip, set the duration up to 30 seconds or choose 0 to turn it off.
+
+## Compatibility
+
+The same APK has been tested on both boxes below. SkyDrive runs on the box, which connects to your car's display through a supported CarPlay or Android Auto mode. Your car's original infotainment system stays unchanged.
+
+| Android car box | Android | Firmware |
+| --- | --- | --- |
+| Carlinkit Tbox Ambient | 13 | BRUXE |
+| Ottocast OttoAibox P3 Pro | 13 | OttoDrive 3.0 |
+
+Neither model requires root. On other boxes running Android 13 or later, embedded windows, touch input and system controls depend on the firmware. Check permissions under **Settings → Diagnostics**.
 
 ## Installation
 
-SkyDrive is designed for automotive Android boxes running Android 13 or later. Test devices include the **Carlinkit Ambient** with BRUXE firmware and the **Ottocast OttoAibox P3 Pro**. Support for embedded windows and touch varies by firmware.
+Set up the home screen while parked. If you're running 1.x, [back up your settings first](#upgrading-from-1x).
 
-1. [Download the latest APK](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) on your Android box and install it.
-2. Launch SkyDrive and open **Settings → Touch**. Starting with 2.0.8, SkyDrive handles touch through Android without an Accessibility service. If touch is unavailable, tap **Retry check**. Use **Open separately** to launch the app in its own Android window.
-3. Open **Presets** and configure your home screen.
-4. Starting with version 1.0.16, choose English or Russian in **Settings → Language** (initially **Настройки → Язык**).
-5. To use SkyDrive instead of the factory home screen, choose it under **Settings → Home and auto-start**.
-
-The music widget can control the active player without notification access. Track titles, artwork and playback progress require system access to media sessions. Check the permission status in **Settings → Diagnostics**. For automatic city selection in the weather widget, allow location access.
+1. [Download the APK](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) on the box or transfer it from your computer. Open it in **Downloads**. If Android prompts you, allow the browser or file manager to install the app.
+2. Launch SkyDrive and choose English or Russian. You can change this later under **Settings → Language**.
+3. Install the apps you want to use on the box. Tap **Create first preset**, choose a [layout](#presets) and tap **Save and open**.
+4. For automatic startup, go to **Settings → Home and auto-start → Set as default launcher**. Select SkyDrive in Android to return to your saved preset when the box starts.
 
 ## Updates
 
-**If you have SkyDrive 2.x**, open **Settings → Updates** and tap **Check**. If the button already says **Update available**, open it directly. Tap **Download**, then **Install with confirmation** and confirm the installation in Android.
+**Over-the-air updates for 2.x.** Go to **Settings → Updates → Check**. If you already see **Update available**, tap it. Read the release notes, select **Download → Install with confirmation** and confirm the installation in Android.
 
-**One-time migration from 1.x to 2.x.** The final [1.0.21 release](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.21.apk) explains the transition. Back up your settings, uninstall SkyDrive 1.x, install [SkyDrive 2.x from GitHub Releases](https://github.com/iskyneon/skydrive/releases/latest), restore settings and grant any required Android permissions again.
+> SkyDrive 2.x APKs use a publicly available AOSP test key. For manual installation, download the APK only from the official SkyDrive repository. The in-app updater separately verifies the [OTA manifest](latest-v2.json) signature and the APK's SHA-256 checksum.
 
-If SkyDrive is your default home screen, it launches at device startup and returns after a normal update, when supported by the firmware.
+### Upgrading from 1.x
 
-## Uninstalling
+The signing certificate changed, so the first upgrade requires a manual installation. The [last 1.x release](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.21.apk) also includes instructions.
 
-Open **Settings → SkyDrive → Uninstall SkyDrive**. If SkyDrive is the default home screen, first select the factory launcher in Android's system settings. Return to SkyDrive and confirm removal in Android. Other installed apps and their data remain on the device.
+1. **Before uninstalling**, go to **Settings → Backup and restore → Create backup**. Save the file in Downloads or on external storage.
+2. If SkyDrive is your default home app, switch back to the original launcher. Uninstall SkyDrive 1.x and install the [current release](https://github.com/iskyneon/skydrive/releases/latest).
+3. Open **Settings → Backup and restore → Restore from file**. Grant Android permissions again and set SkyDrive as your default home app if needed.
+
+## FAQ
+
+<details>
+<summary>What if an embedded app doesn't respond to touch?</summary>
+
+Go to **Settings → Touch → Retry check**. Since 2.0.8, touch input works without an accessibility service. If the firmware denies the required system permission, tap **Open separately** in the app window.
+
+</details>
+
+<details>
+<summary>Why is music playing without a track title or cover art?</summary>
+
+Playback controls work without notification access. Cover art, track titles and playback progress require access to Android media sessions. Check `MEDIA_CONTENT_CONTROL` under **Settings → Diagnostics**.
+
+</details>
+
+<details>
+<summary>How do I move my presets to a new box?</summary>
+
+Use **Settings → Backup and restore** to create a backup, then restore it on the new box. It includes presets, widgets, data source settings, language and appearance. Restoring replaces the current SkyDrive settings. Install apps, copy personal photos and grant permissions separately.
+
+</details>
+
+<details>
+<summary>How do I restore the original home screen and uninstall SkyDrive?</summary>
+
+Select the original launcher as the default home app in Android. In SkyDrive, open **Settings → Uninstall SkyDrive** and confirm removal. Other apps and their data stay on the box.
+
+</details>
 
 ---
 
-SkyDrive Launcher is distributed free of charge. It does not require its own account or subscription; third-party apps and online services may have their own terms of use.
+SkyDrive Launcher is free. No account or subscription is required. Third-party apps and online services may have their own terms.
 
 Copyright © 2026 Skyneon. All rights reserved.
