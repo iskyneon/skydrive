@@ -114,33 +114,93 @@ The signing certificate changed, so the first upgrade requires a manual installa
 2. If SkyDrive is your default home app, switch back to the original launcher. Uninstall SkyDrive 1.x and install the [current release](https://github.com/iskyneon/skydrive/releases/latest).
 3. Open **Settings → Backup and restore → Restore from file**. Grant Android permissions again and set SkyDrive as your default home app if needed.
 
+### Moving to a new box
+
+Use **Settings → Backup and restore** to create a backup, then restore it on the new box. It includes presets, widgets, data source settings, language and appearance. Restoring replaces the current SkyDrive settings. Install apps, copy personal photos and grant permissions separately.
+
 ## FAQ
 
 <details>
-<summary>What if an embedded app doesn't respond to touch?</summary>
+<summary>Which car boxes support SkyDrive?</summary>
 
-Go to **Settings → Touch → Retry check**. Since 2.0.8, touch input works without an accessibility service. If the firmware denies the required system permission, tap **Open separately** in the app window.
+SkyDrive has been tested on the Carlinkit Tbox Ambient with BRUXE firmware and the Ottocast OttoAibox P3 Pro. P3 Pro support starts with version 2.0.8. Embedded windows and system controls on other models depend on the firmware.
+
+</details>
+
+<details>
+<summary>How do I update SkyDrive 2.x?</summary>
+
+Open Settings → Updates and tap Check. If you see Update available, open it directly. Tap Download, then Install with confirmation and approve the update in Android.
+
+</details>
+
+<details>
+<summary>What if an embedded app does not respond to touch?</summary>
+
+Go to Settings → Touch and tap Retry check. Since version 2.0.8, SkyDrive handles touch through Android without an Accessibility service. If the firmware does not grant the required permission, tap Open separately in the app pane.
 
 </details>
 
 <details>
 <summary>Why is music playing without a track title or cover art?</summary>
 
-Playback controls work without notification access. Cover art, track titles and playback progress require access to Android media sessions. Check `MEDIA_CONTENT_CONTROL` under **Settings → Diagnostics**.
+From version 2.0.8, SkyDrive sends playback commands through Android without notification access. Cover art, track titles and playback progress require access to media sessions. Look for `MEDIA_CONTENT_CONTROL` under Settings → Diagnostics.
 
 </details>
 
 <details>
-<summary>How do I move my presets to a new box?</summary>
+<summary>Do I install SkyDrive on my phone?</summary>
 
-Use **Settings → Backup and restore** to create a backup, then restore it on the new box. It includes presets, widgets, data source settings, language and appearance. Restoring replaces the current SkyDrive settings. Install apps, copy personal photos and grant permissions separately.
+Install the APK on the car box. The box connects to your car display using a supported CarPlay or Android Auto mode. SkyDrive replaces the home screen on the box.
 
 </details>
 
 <details>
-<summary>How do I restore the original home screen and uninstall SkyDrive?</summary>
+<summary>Do I need root or a different firmware?</summary>
 
-Select the original launcher as the default home app in Android. In SkyDrive, open **Settings → Uninstall SkyDrive** and confirm removal. Other apps and their data stay on the box.
+You can install SkyDrive on supported models without root. System features depend on the firmware. SkyDrive 2.x uses a public AOSP test key. Only download the APK from the official SkyDrive repository.
+
+</details>
+
+<details>
+<summary>Which Control Centre features are available?</summary>
+
+Tap the clock to open Control Centre. Wi-Fi, Bluetooth, mobile data and volume have been tested on Ambient. Available controls depend on firmware and permissions. VPN support also depends on your VPN app.
+
+</details>
+
+<details>
+<summary>How do I move from 1.x to 2.x?</summary>
+
+The signing certificate changed, so the first upgrade requires a manual installation. Back up settings, uninstall SkyDrive 1.x and install 2.x from [GitHub Releases](https://github.com/iskyneon/skydrive/releases/latest). Restore your settings and grant any needed permissions. Future updates are available in the app.
+
+</details>
+
+<details>
+<summary>Can I restore the factory home screen?</summary>
+
+Yes. Select the factory launcher as your default home app. To remove SkyDrive, open Settings → Uninstall SkyDrive and confirm. Other apps and their data stay on the box.
+
+</details>
+
+<details>
+<summary>Is there a paid version or subscription?</summary>
+
+SkyDrive is free. No account or subscription is required. Third-party apps and online services may have their own terms.
+
+</details>
+
+<details>
+<summary>Where is the three-window mode?</summary>
+
+Go to Settings → Appearance → Large screen and select Enabled. Open the preset editor, choose Three zones and select an app or widget for each zone. Choose Auto, Two on right, Two below or In a row. If three zones do not fit, try a lower app DPI.
+
+</details>
+
+<details>
+<summary>Can I send my demo settings to the car?</summary>
+
+The preview is for trying layouts. It does not connect to your car, open apps or change the box. Recreate your preferred layout in the launcher with apps installed on your box.
 
 </details>
 
