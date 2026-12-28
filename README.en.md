@@ -17,7 +17,7 @@ Navigation, music, weather and the apps you need — on a single screen. SkyDriv
 - **Two apps at once.** For example, navigation and music side by side. Both run inside SkyDrive in their own interactive windows, without Android's split-screen divider.
 - **Presets.** Create your own workspaces: one full-screen app, two apps side by side, an app with widgets, or a combination of widgets. Choose installed apps, arrange zones and adjust their proportions.
 - **Quick-access dock.** Position it on the left, right, top or bottom, or hide it to make more room. The clock, date, weekday, mobile network and Wi-Fi indicators are always at hand while the dock is visible.
-- **Control Center.** Tap the clock and connection indicators to open it in the larger preset zone. Wi-Fi, Bluetooth, mobile data, hotspot, VPN, volume and power. Direct system toggles are intended for compatible Carlinkit Ambient devices; VPN connection support depends on the client.
+- **Control Center.** Tap the clock and connection indicators to open it in the larger preset zone. Wi-Fi, Bluetooth, mobile data, hotspot, VPN, volume and power. Available controls depend on firmware and system permissions. VPN controls also depend on the VPN client.
 - **App library.** Browse installed apps, search, and launch them normally in full screen.
 - **Immersive interface.** Rounded windows, translucent panels, a consistent dark theme and large controls designed for wide automotive displays.
 
@@ -43,17 +43,19 @@ Four original panoramic backgrounds: morning sunrise, bright daylight, evening s
 
 ## Installation
 
-SkyDrive is intended for compatible automotive Android AI Boxes running Android 13 or later. Its primary test platform is the **Carlinkit Ambient** with BRUXE firmware. Embedded windows and touch behavior may vary across devices and firmware.
+SkyDrive is designed for automotive Android boxes running Android 13 or later. Test devices include the **Carlinkit Ambient** with BRUXE firmware and the **Ottocast OttoAibox P3 Pro**. Support for embedded windows and touch varies by firmware.
 
 1. [Download the latest APK](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) on your Android box and install it.
-2. Launch SkyDrive. From 2.0.1, on matching Ambient firmware the app attempts native touch forwarding; Accessibility is not requested at startup. If touches do not work, open **Settings → Touch** to check the status or configure the fallback.
+2. Launch SkyDrive and open **Settings → Touch**. Starting with 2.0.8, SkyDrive handles touch through Android without an Accessibility service. If touch is unavailable, tap **Retry check**. Use **Open separately** to launch the app in its own Android window.
 3. Open **Presets** and configure your home screen.
 4. Starting with version 1.0.16, choose English or Russian in **Settings → Language** (initially **Настройки → Язык**).
 5. To use SkyDrive instead of the factory home screen, choose it under **Settings → Home and auto-start**.
 
-The music widget requires notification access, and automatic weather location requires location permission. Both are optional.
+The music widget can control the active player without notification access. Track titles, artwork and playback progress require system access to media sessions. Check the permission status in **Settings → Diagnostics**. For automatic city selection in the weather widget, allow location access.
 
 ## Updates
+
+**If you have SkyDrive 2.x**, open **Settings → Updates** and tap **Check**. If the button already says **Update available**, open it directly. Tap **Download**, then **Install with confirmation** and confirm the installation in Android.
 
 **One-time migration from 1.x to 2.x.** The final [1.0.21 release](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.1.0.21.apk) explains the transition. Back up your settings, uninstall SkyDrive 1.x, install [SkyDrive 2.x from GitHub Releases](https://github.com/iskyneon/skydrive/releases/latest), restore settings and grant any required Android permissions again.
 
