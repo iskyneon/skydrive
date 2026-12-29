@@ -27,6 +27,14 @@ A preset remembers your apps, widgets, window proportions and app scaling. Run t
 | Road trip | A map next to a narrow column with radio, weather, news and rates | Two zones, 70:30 with Combo |
 | Wide display | Navigation, Yandex Music and a parking map in 2GIS | Three zones, In a row |
 
+**Editing presets.** Tap the pencil on a preset card. The editor offers three actions.
+
+- **Save** updates the preset and returns to the list. The windows on your home screen stay as they are.
+- **Copy** creates a separate preset with your current edits. The original stays unchanged.
+- **Open** loads the last saved version on the home screen. Any unsaved edits are discarded.
+
+To open a preset directly from the list, tap its preview or name.
+
 **Quick Preset.** Tap the two arrows on the dock to cycle through your presets. After the last one, SkyDrive returns to the first. It skips layouts that do not fit and presets with unavailable apps or widgets. If the list is empty, the preset editor opens.
 
 ### Set up a map with music and weather
@@ -34,7 +42,7 @@ A preset remembers your apps, widgets, window proportions and app scaling. Run t
 1. Open **Presets → + New → Two zones**.
 2. On the left, tap **App → Choose app** and select your navigation app.
 3. On the right, tap **Widgets → + Choose widget → Music**, then **+ Second widget → Weather**.
-4. Under **Screen proportions**, select **60:40** and tap **Save and open**. The map fills the left side from top to bottom. The two widgets share the right side equally.
+4. Under **Screen proportions**, select **60:40** and tap **Save**. Tap the saved preset in the list to open it. The map fills the left side from top to bottom. The two widgets share the right side equally.
 
 To keep the full music app on the right, select it under **App** and tap **+ Bottom → Weather**. Give the forecast 30%, 38% or 50% of the height. Use **+ Top** to put it above the app. You can add both at once. If they take up more than 64% of the height together, SkyDrive scales them down proportionally to leave room for the app.
 
@@ -44,7 +52,7 @@ Starting with [2.1.0](https://github.com/iskyneon/skydrive/releases/tag/2.1.0), 
 
 1. Go to **Settings → Appearance → Large screen → Enabled**.
 2. Open **Presets → + New → Three zones** and choose an app or widget for each zone.
-3. Choose a **Window layout** and tap **Save and open**.
+3. Choose a **Window layout** and tap **Save**. Tap the saved preset in the list to open it.
 
 ![Stacked windows on the right or below, three in a row and a compact layout for 800 × 480](assets/skydrive-layouts.en.gif)
 
@@ -138,7 +146,7 @@ Set up the home screen while parked. If you're running 1.x, [back up your settin
 
 1. [Download the APK](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) on the box or transfer it from your computer. Open it in **Downloads**. If Android prompts you, allow the browser or file manager to install the app.
 2. Install any apps you want to add to your favorites. Open SkyDrive and follow the [setup wizard](#setup-wizard) or restore a backup.
-3. If the dashboard has no presets yet, tap **Create first preset**, choose a [layout](#presets) and tap **Save and open**.
+3. If the dashboard has no presets yet, tap **Create first preset**, choose a [layout](#presets) and tap **Save**. Tap the saved preset in the list to open it.
 
 ## Setup wizard
 
