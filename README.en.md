@@ -12,7 +12,7 @@
 
 *SkyDrive 2.1.0 interface mockups with sample data. The gold rings show where to tap.*
 
-[Presets](#presets) · [Large screen](#large-screen) · [Widgets](#widgets) · [Controls](#controls) · [Appearance](#appearance) · [Compatibility](#compatibility) · [FAQ](#faq)
+[Presets](#presets) · [Large screen](#large-screen) · [Widgets](#widgets) · [Driver profiles](#driver-profiles) · [Controls](#controls) · [Appearance](#appearance) · [Compatibility](#compatibility) · [FAQ](#faq)
 
 ## Presets
 
@@ -74,9 +74,16 @@ Starting with [2.1.0](https://github.com/iskyneon/skydrive/releases/tag/2.1.0), 
 
 Live data and internet radio require an internet connection.
 
+## Driver profiles
+
+[SkyDrive 2.2.0](https://github.com/iskyneon/skydrive/releases/tag/2.2.0) lets each driver set up their own dashboard. Open **Settings → Driver profiles**, enable profiles and tap **Add driver**. The primary driver keeps the existing setup. Each driver gets their own presets, widgets, wallpapers, favorite apps and radio stations.
+
+Choose a driver at startup or tap the clock, then the avatar in Control center. SkyDrive remembers the last driver. SkyDrive clears guest settings when you exit Guest mode. Everyone shares the same accounts in third-party apps.
+
 ## Controls
 
 - **Dock.** Pin the dock to any edge, or hide it and tap the narrow strip to bring it back. It shows the time, date, day of the week and network status. The active icon turns gold. Tap the four squares to find an installed app and open it full screen.
+- **Favorite apps.** Open **Settings → Favorite apps**, enable the second dock and tap **Choose apps**. Tap apps in the order you want. The dock appears opposite the main dock and collapses independently. Tap an icon to open the app full screen or tap the star at the start of the dock to manage favorites.
 - **Control center.** Tap the clock to adjust or mute the volume, manage Wi-Fi, Bluetooth, mobile data, hotspot and VPN, or open the power menu or Android settings. The second window stays visible. Available controls depend on firmware and permissions. VPN requires a compatible client.
 - **Steering wheel buttons.** Open **Settings → Music** and enable **Media buttons**. While SkyDrive is open, compatible buttons let you skip tracks and pause or resume music and radio.
 
@@ -112,9 +119,11 @@ Neither model requires root. On other boxes running Android 13 or later, embedde
 Set up the home screen while parked. If you're running 1.x, [back up your settings first](#upgrading-from-1x).
 
 1. [Download the APK](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) on the box or transfer it from your computer. Open it in **Downloads**. If Android prompts you, allow the browser or file manager to install the app.
-2. Launch SkyDrive and choose English or Russian. You can change this later under **Settings → Language**.
+2. On first launch, choose your language. If you have a ZIP or JSON backup, tap **Restore from file**. To start fresh, follow the wizard to choose a layout, favorite apps, driver profiles and startup behavior.
 3. Install the apps you want to use on the box. Tap **Create first preset**, choose a [layout](#presets) and tap **Save and open**.
-4. For automatic startup, go to **Settings → Home and auto-start → Set as default launcher**. Select SkyDrive in Android to return to your saved preset when the box starts.
+4. To start SkyDrive automatically, choose it as your Home app in Android. Open the system prompt on the last page of the wizard or under **Settings → Home and auto-start**.
+
+After an update, you can run the wizard manually. Open **Settings** and tap **Setup wizard** next to **Driver profiles**. To change the language, open **Settings → Language**.
 
 ## Updates
 
@@ -134,7 +143,12 @@ The signing certificate changed, so the first upgrade requires a manual installa
 
 ### Moving to a new box
 
-Use **Settings → Backup and restore** to create a backup, then restore it on the new box. It includes presets, widgets, data source settings, language and appearance. Restoring replaces the current SkyDrive settings. Install apps, copy personal photos and grant permissions separately.
+Open **Settings → Backup and restore** and choose what to transfer.
+
+- **Save all** creates a ZIP containing all permanent profiles, their settings, avatars and personal wallpapers. Keep the archive in a safe place. Restoring it replaces all profiles on the device after confirmation.
+- **Back up profile settings · JSON** saves the current driver’s settings without photos. Older JSON backups also work. Restoring a JSON file changes only the current driver’s settings.
+
+On the new box, tap **Restore from file** in the wizard or the backup settings. Install the apps you need, grant Android permissions and select SkyDrive as your Home app if desired. Guest sessions and third-party app data are excluded.
 
 ## FAQ
 
