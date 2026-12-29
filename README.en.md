@@ -269,6 +269,4 @@ The preview is for trying layouts. It does not connect to your car, open apps or
 
 ---
 
-SkyDrive Launcher is free. No account or subscription is required. Third-party apps and online services may have their own terms.
-
 Copyright © 2026 Skyneon. All rights reserved.
