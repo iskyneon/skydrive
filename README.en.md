@@ -4,15 +4,15 @@
 
 **Navigation, music and widgets on one dashboard.** SkyDrive replaces the home screen on your Android car box. Save a layout for city driving and another for road trips, then switch between them with a single tap.
 
-[**Download APK**](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) · [Release notes](https://github.com/iskyneon/skydrive/releases/latest) · [Installation](#installation) · [Updates](#updates)
+[**Download APK**](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) · [Release notes](https://github.com/iskyneon/skydrive/releases/latest) · [Installation](#installation) · [Setup wizard](#setup-wizard) · [Updates](#updates)
 
 [![Version](https://img.shields.io/github/v/release/iskyneon/skydrive?style=flat-square&label=Version&color=2563EB)](https://github.com/iskyneon/skydrive/releases/latest) ![Free](https://img.shields.io/badge/Free-25855A?style=flat-square) ![Android 13 and later](https://img.shields.io/badge/Android%2013%2B-27834F?style=flat-square&logo=android&logoColor=white) ![No root](https://img.shields.io/badge/No%20root-475569?style=flat-square) ![English and Russian UI](https://img.shields.io/badge/EN%20%2F%20RU-8066BA?style=flat-square)
 
-![SkyDrive 2.1.0 demo showing navigation, music, weather, the control center, Quick Preset, the Combo widget, three windows and wallpaper selection](assets/skydrive-demo.en.gif)
+![SkyDrive 2.2.0 showing maps, music, weather, driver switching, the favorites dock, Quick Preset, Combo, three windows and wallpapers](assets/skydrive-demo.en.gif)
 
-*SkyDrive 2.1.0 interface mockups with sample data. The gold rings show where to tap.*
+*[SkyDrive 2.2.0](https://github.com/iskyneon/skydrive/releases/tag/2.2.0) interface mockups with sample data. Gold rings show where to tap.*
 
-[Presets](#presets) · [Large screen](#large-screen) · [Widgets](#widgets) · [Driver profiles](#driver-profiles) · [Controls](#controls) · [Appearance](#appearance) · [Compatibility](#compatibility) · [FAQ](#faq)
+[Presets](#presets) · [Large screen](#large-screen) · [Widgets](#widgets) · [Driver profiles](#driver-profiles) · [Favorite apps](#favorite-apps) · [Controls](#controls) · [Appearance](#appearance) · [Compatibility](#compatibility) · [FAQ](#faq)
 
 ## Presets
 
@@ -76,14 +76,32 @@ Live data and internet radio require an internet connection.
 
 ## Driver profiles
 
-[SkyDrive 2.2.0](https://github.com/iskyneon/skydrive/releases/tag/2.2.0) lets each driver set up their own dashboard. Open **Settings → Driver profiles**, enable profiles and tap **Add driver**. The primary driver keeps the existing setup. Each driver gets their own presets, widgets, wallpapers, favorite apps and radio stations.
+If you share a car, each driver can have their own dashboard. Michael keeps a music player next to the map. Anna adds the weather forecast and a dock for her favorite apps.
 
-Choose a driver at startup or tap the clock, then the avatar in Control center. SkyDrive remembers the last driver. SkyDrive clears guest settings when you exit Guest mode. Everyone shares the same accounts in third-party apps.
+![Choosing a driver at startup and switching from Michael to Anna using the clock and the avatar in Control center](assets/skydrive-drivers.en.gif)
+
+- **Create a profile.** Open **Settings → Driver profiles**, enable profiles and tap **Add driver**. Enter a name and tap **Create profile**. Keep the initials or choose a photo for the avatar.
+- **Switch drivers.** Tap the clock, then the avatar in Control center, and choose a name. SkyDrive remembers the last driver.
+- **Choose at startup.** Turn on **Choose a driver at startup** in the profile settings. If the list does not appear, check **Settings → Appearance → Startup screen**. A duration of zero seconds skips the startup screen.
+- **Use a guest profile.** Enable **Guest mode** in the profile settings, then select **Guest** from the list of drivers. SkyDrive clears the guest settings when you leave the session.
+
+The primary driver keeps the existing setup. Each new driver starts with an empty dashboard and can choose their own presets, widgets, wallpapers, favorite apps and radio stations. **Everyone shares the same third-party app accounts**, including guests.
+
+## Favorite apps
+
+The second dock matches the width of the main dock and sits on the opposite edge. If the clock is on the left, favorites appear on the right. Tap an icon to open the app full screen. Return to SkyDrive to see your preset again.
+
+![The favorites dock beside the map and player. Tap the star, reorder icons, open a radio app, then collapse and restore the dock](assets/skydrive-favorites.en.gif)
+
+1. Open **Settings → Favorite apps** and enable **Favorites dock**.
+2. Tap **Choose apps** and select apps in the order you want. Tap an app again to deselect it.
+3. Tap the **star** at the start of the dock to edit your list. Use the arrows to move an icon or tap **×** to remove it from favorites. An empty dock shows a **plus** in place of the star.
+
+The two docks collapse independently. Tap the button at the end of a dock to hide it, then tap the narrow strip with the arrow to bring it back. To turn the second dock off completely, go to **Favorite apps**.
 
 ## Controls
 
 - **Dock.** Pin the dock to any edge, or hide it and tap the narrow strip to bring it back. It shows the time, date, day of the week and network status. The active icon turns gold. Tap the four squares to find an installed app and open it full screen.
-- **Favorite apps.** Open **Settings → Favorite apps**, enable the second dock and tap **Choose apps**. Tap apps in the order you want. The dock appears opposite the main dock and collapses independently. Tap an icon to open the app full screen or tap the star at the start of the dock to manage favorites.
 - **Control center.** Tap the clock to adjust or mute the volume, manage Wi-Fi, Bluetooth, mobile data, hotspot and VPN, or open the power menu or Android settings. The second window stays visible. Available controls depend on firmware and permissions. VPN requires a compatible client.
 - **Steering wheel buttons.** Open **Settings → Music** and enable **Media buttons**. While SkyDrive is open, compatible buttons let you skip tracks and pause or resume music and radio.
 
@@ -119,11 +137,24 @@ Neither model requires root. On other boxes running Android 13 or later, embedde
 Set up the home screen while parked. If you're running 1.x, [back up your settings first](#upgrading-from-1x).
 
 1. [Download the APK](https://raw.githubusercontent.com/iskyneon/skydrive/main/skydrive.latest.apk) on the box or transfer it from your computer. Open it in **Downloads**. If Android prompts you, allow the browser or file manager to install the app.
-2. On first launch, choose your language. If you have a ZIP or JSON backup, tap **Restore from file**. To start fresh, follow the wizard to choose a layout, favorite apps, driver profiles and startup behavior.
-3. Install the apps you want to use on the box. Tap **Create first preset**, choose a [layout](#presets) and tap **Save and open**.
-4. To start SkyDrive automatically, choose it as your Home app in Android. Open the system prompt on the last page of the wizard or under **Settings → Home and auto-start**.
+2. Install any apps you want to add to your favorites. Open SkyDrive and follow the [setup wizard](#setup-wizard) or restore a backup.
+3. If the dashboard has no presets yet, tap **Create first preset**, choose a [layout](#presets) and tap **Save and open**.
 
-After an update, you can run the wizard manually. Open **Settings** and tap **Setup wizard** next to **Driver profiles**. To change the language, open **Settings → Language**.
+## Setup wizard
+
+SkyDrive opens the wizard automatically on a fresh install. After an update, open **Settings → Setup wizard** next to **Driver profiles** to run it again.
+
+![Five steps in the SkyDrive setup wizard — language, home screen, favorite apps, driver profiles and automatic startup](assets/skydrive-wizard.en.gif)
+
+| Step | What to choose |
+| --- | --- |
+| 1. Language | Choose English or Russian. If you are moving to a new box, tap **Restore from file** and open your [ZIP or JSON backup](#moving-to-a-new-box). |
+| 2. Home screen | Choose **Standard** for one app or two windows. For three zones, choose [Large screen](#large-screen). |
+| 3. Favorite apps | Select **Show dock → Choose apps** and tap the icons you want. Choose **No dock** to keep just the main dock. |
+| 4. Driver profiles | Keep **One driver** or select **Multiple drivers**. Enter names and decide whether to offer a driver picker at startup and allow guests. |
+| 5. Starting SkyDrive | Tap **Start SkyDrive automatically** and choose SkyDrive as your Home app in the Android dialog. You can also keep your current launcher and open SkyDrive manually. |
+
+Tap **Done** to save your settings. Tapping **Later** on the first screen saves only your language choice. To change it, go to **Settings → Language**. To select a different launcher, open **Settings → Home and auto-start**.
 
 ## Updates
 
